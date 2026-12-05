@@ -72,7 +72,7 @@ var noticeData = {
       titleEn: 'Toshikoshi Soba (New Year\'s Eve Noodles) to Take Home: Order by Saturday, December 26',
       bodyEn:
         'Thank you very much for your continued patronage of Yuyu-Juan.\n\n' +
-        'Enjoy the taste of our restaurant at home. We have prepared our three most popular soba ' +
+        'Enjoy the taste of our restaurant at home. We have prepared three of our popular soba ' +
         'for New Year\'s Eve (<strong>limited to 300 servings</strong>).\n\n' +
         '<strong>Set of three: 3,500 yen</strong> (tax included)\n' +
         'One each of Yuyu Soba, Pork Belly Soba and Tebichi Soba (Pig\'s Feet)\n\n' +
