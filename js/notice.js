@@ -46,8 +46,12 @@ var noticeData = {
     {
       // ご予約受付の締切（12月26日）いっぱいで消す
       endAt: '2026-12-27 00:00',
-      title: '年越しそばのお持ち帰り、ご予約受付中です（12月26日（土）まで）',
+      title: '12月26日（土）まで、年越しそばのお持ち帰りのご予約受付中です。',
       body:
+        // チラシの画像は題のすぐ下に出す（12/5 本人の指示）
+        '<img src="/images/toshikoshi-soba-2026.webp" width="1055" height="1491" ' +
+        'alt="年越しそばのチラシ。3食セット3,500円（税込）、ご予約受付は12月26日（土）まで、' +
+        'お受け渡しは12月28日（月）から31日（木）まで、店舗のみ" class="block w-full h-auto mb-4 rounded">' +
         'いつも悠愉樹庵をご利用いただき、誠にありがとうございます。\n\n' +
         'お店の味をご自宅で。人気のそば3種を、年越しそば用にご用意しました' +
         '（<strong>限定300食</strong>）。\n\n' +
@@ -65,12 +69,14 @@ var noticeData = {
         'InstagramのDM（<a href="https://www.instagram.com/yuyu_jyuan/" target="_blank" rel="noopener" ' +
         'class="underline">@yuyu_jyuan</a>）にてお待ちしております。\n\n' +
         '※写真はイメージです。\n' +
-        '※数量限定のため、売り切れの際はご了承ください。' +
-        '<img src="/images/toshikoshi-soba-2026.webp" width="1055" height="1491" ' +
-        'alt="年越しそばのチラシ。3食セット3,500円（税込）、ご予約受付は12月26日（土）まで、' +
-        'お受け渡しは12月28日（月）から31日（木）まで、店舗のみ" class="block w-full h-auto mt-3 rounded">',
+        '※数量限定のため、売り切れの際はご了承ください。',
       titleEn: 'Toshikoshi Soba (New Year\'s Eve Noodles) to Take Home: Order by Saturday, December 26',
       bodyEn:
+        // 日本語と同じく、チラシの画像は題のすぐ下に出す
+        '<img src="/images/toshikoshi-soba-2026.webp" width="1055" height="1491" ' +
+        'alt="Flyer for New Year\'s Eve soba to take home. Set of three: 3,500 yen (tax included). ' +
+        'Order by Saturday, December 26. Pick-up at the restaurant from Monday, December 28 ' +
+        'to Thursday, December 31." class="block w-full h-auto mb-4 rounded">' +
         'Thank you very much for your continued patronage of Yuyu-Juan.\n\n' +
         'Enjoy the taste of our restaurant at home. We have prepared three of our popular soba ' +
         'for New Year\'s Eve (<strong>limited to 300 servings</strong>).\n\n' +
@@ -90,11 +96,7 @@ var noticeData = {
         '(<a href="https://www.instagram.com/yuyu_jyuan/" target="_blank" rel="noopener" ' +
         'class="underline">@yuyu_jyuan</a>).\n\n' +
         '* Photos are for illustration only.\n' +
-        '* Quantities are limited, so items may sell out.' +
-        '<img src="/images/toshikoshi-soba-2026.webp" width="1055" height="1491" ' +
-        'alt="Flyer for New Year\'s Eve soba to take home. Set of three: 3,500 yen (tax included). ' +
-        'Order by Saturday, December 26. Pick-up at the restaurant from Monday, December 28 ' +
-        'to Thursday, December 31." class="block w-full h-auto mt-3 rounded">'
+        '* Quantities are limited, so items may sell out.'
     }
   ]
 
