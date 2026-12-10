@@ -19,4 +19,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://jyuan.jp/campaign/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jyuan.jp/campaign/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jyuan.jp/en/campaign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jyuan.jp/en/campaign/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jyuan.jp/en/campaign/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://jyuan.jp/campaign/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jyuan.jp/en/campaign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jyuan.jp/en/campaign/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
