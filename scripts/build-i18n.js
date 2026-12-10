@@ -192,6 +192,23 @@ function renderPage(key, t, menu, labels) {
 ` : '';
   const reviewsScript = t.reviews ? '\n<script src="/js/reviews.js?v=20261110c" defer></script>' : '';
 
+  /* 期間限定のご案内（文言がある言語だけ。中身は js/campaign-data.js。
+     入口と帯は、載せる品があるときだけ js/campaign.js が出す） */
+  const campaignLink = t.campaign ? `
+        <a href="${esc(t.campaign.path)}" hidden data-campaign-link class="font-bold text-red-700 hover:text-red-600">${esc(t.campaign.nav)}</a>` : '';
+  const campaignBand = t.campaign ? `
+<section id="campaign-band" hidden data-campaign-band class="bg-red-700/95 text-white py-6 px-4" aria-labelledby="campaign-band-heading">
+  <div class="max-w-4xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+    <div class="text-left">
+      <h2 id="campaign-band-heading" class="text-xl md:text-2xl font-bold mb-2">${esc(t.campaign.band)}</h2>
+      <ul class="space-y-1" data-campaign-band-list></ul>
+    </div>
+    <a href="${esc(t.campaign.path)}" class="shrink-0 inline-block bg-white text-red-700 font-bold px-6 py-3 rounded text-center hover:bg-red-50">${esc(t.campaign.more)}</a>
+  </div>
+</section>
+` : '';
+  const campaignScripts = t.campaign ? '\n<script src="/js/campaign-data.js?v=20261210" defer></script>\n<script src="/js/campaign.js?v=20261210" defer></script>' : '';
+
   const faqItems = t.faq.items
     .map(([q, a]) => `      <div>\n        <h3 class="font-bold text-lg mb-1">${esc(q)}</h3>\n        <p class="leading-relaxed">${esc(a)}</p>\n      </div>`)
     .join('\n');
@@ -236,7 +253,7 @@ function renderPage(key, t, menu, labels) {
 ${hreflangLinks}
 
   <link rel="preload" as="image" href="/images/exterior1.jpg" fetchpriority="high">
-  <link rel="stylesheet" href="/css/style.css?v=20261110b">
+  <link rel="stylesheet" href="/css/style.css?v=20261210">
 ${fontLinks}
 
   <script type="application/ld+json">
@@ -258,7 +275,7 @@ ${jsonLd(key, t, menu)}
   <div class="max-w-5xl mx-auto px-4 py-2 flex flex-wrap justify-between items-center gap-x-4 gap-y-1">
     <h1 class="text-xl md:text-2xl font-bold text-red-700">${esc(t.brand)} <span class="text-sm font-normal text-gray-600">${esc(t.brandSub)}</span></h1>
     <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
-      <nav class="hidden md:flex gap-4" aria-label="${esc(t.nav.menu)}">
+      <nav class="hidden md:flex gap-4" aria-label="${esc(t.nav.menu)}">${campaignLink}
         <a href="#visit" class="hover:text-red-600">${esc(t.nav.visit)}</a>
         <a href="#menu" class="hover:text-red-600">${esc(t.nav.menu)}</a>${t.reviews && t.nav.reviews ? `
         <a href="#reviews" class="hover:text-red-600">${esc(t.nav.reviews)}</a>` : ''}
@@ -280,7 +297,7 @@ ${jsonLd(key, t, menu)}
     <p class="text-sm mt-2">${esc(t.hero.sub)}</p>
   </div>
 </section>
-
+${campaignBand}
 <section id="visit" class="bg-gray-100/95 py-8 px-4">
   <div class="max-w-4xl mx-auto">
     <h2 class="text-2xl font-bold mb-4 text-center">${esc(t.facts.heading)}</h2>
@@ -407,7 +424,7 @@ ${busItems}
 </footer>
 
 <script src="/js/notice.js?v=20261205b"></script>
-<script src="/js/notice-modal.js?v=20261102" defer></script>
+<script src="/js/notice-modal.js?v=20261102" defer></script>${campaignScripts}
 <script src="/js/i18n-page.js?v=20261102" defer></script>${reviewsScript}
 
 </body>

@@ -106,6 +106,8 @@ module.exports = {
     },
     cta: { call: 'Call', map: 'Map' },
     notice: { label: 'Notice', close: 'Close', closeAria: 'Close' },
+    /* 期間限定のご案内（中身は js/campaign-data.js。この言語のページは /en/campaign/） */
+    campaign: { path: '/en/campaign/', nav: 'Limited-Time Offers', band: 'Limited-Time Offers', more: 'See details' },
     imageModal: { label: 'Enlarged image', alt: 'Enlarged image', closeAria: 'Close' },
     footer: { hours: 'Hours', closed: 'Closed', closedValue: 'Sundays', payment: 'Payment', paymentValue: 'Cash only', parking: 'Parking', parkingValue: 'About 15 cars', rights: 'All rights reserved.' },
     addressShort: '824-1 Yagi, Nakagusuku, Okinawa 901-2405',

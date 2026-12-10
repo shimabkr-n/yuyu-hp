@@ -34,7 +34,7 @@
   <link rel="preload" as="image" href="images/exterior1.jpg" fetchpriority="high">
 
   <!-- TailwindCSS (ビルド版) -->
-  <link rel="stylesheet" href="/css/style.css?v=20261110b">
+  <link rel="stylesheet" href="/css/style.css?v=20261210">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -170,6 +170,8 @@
         &#9776;
     </button>
     <nav id="main-nav" class="hidden md:flex space-x-2.5 xl:space-x-4 text-sm items-center">
+      <!-- 期間限定のページへの入口（js/campaign.js が、載せる品があるときだけ出す） -->
+      <a href="/campaign/" hidden data-campaign-link class="font-bold text-red-700 hover:text-red-600">期間限定</a>
       <a href="#menu" class="hover:text-red-600">お品書き</a>
       <a href="#reviews" class="hover:text-red-600">お客様の声</a>
       <a href="#concept" class="hover:text-red-600">こだわり</a>
@@ -186,6 +188,7 @@
     <a href="/en/" hreflang="en" lang="en" class="underline">English</a>
   </nav>
   <div id="navMobile" class="md:hidden hidden px-4 pb-4">
+    <a href="/campaign/" class="block hidden py-2 border-b font-bold text-red-700" data-campaign-link>期間限定</a>
     <a href="#menu" class="block py-2 border-b" onclick="closeMobileMenu()">お品書き</a>
     <a href="#reviews" class="block py-2 border-b" onclick="closeMobileMenu()">お客様の声</a>
     <a href="#concept" class="block py-2 border-b" onclick="closeMobileMenu()">こだわり</a>
@@ -228,6 +231,17 @@
     <p class="text-[1.125rem] md:text-[1.6875rem] leading-relaxed">
       木々に囲まれたどこか懐かしい古民家で、<br>県産食材で織りなす心あたたまる沖縄そばを。
     </p>
+  </div>
+</section>
+
+<!-- 期間限定のご案内の帯（js/campaign.js が、載せる品があるときだけ出す。中身は js/campaign-data.js） -->
+<section id="campaign-band" hidden data-campaign-band class="bg-red-700/95 text-white py-6 px-4" aria-labelledby="campaign-band-heading">
+  <div class="max-w-4xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+    <div class="text-left">
+      <h2 id="campaign-band-heading" class="text-xl md:text-2xl font-bold mb-2">期間限定のご案内</h2>
+      <ul class="space-y-1" data-campaign-band-list></ul>
+    </div>
+    <a href="/campaign/" class="shrink-0 inline-block bg-white text-red-700 font-bold px-6 py-3 rounded text-center hover:bg-red-50">詳しく見る</a>
   </div>
 </section>
 
@@ -427,6 +441,8 @@
 <!-- [Phase3] CODE-03: 全スクリプトを外部ファイルに統合 -->
 <script src="/js/notice.js?v=20261205b"></script>
 <script src="/js/notice-modal.js?v=20261102" defer></script>
+<script src="/js/campaign-data.js?v=20261210" defer></script>
+<script src="/js/campaign.js?v=20261210" defer></script>
 <script src="/js/menu-data.js?v=20261102b" defer></script>
 <script src="/js/menu.js?v=20261102" defer></script>
 <script src="/js/app.js?v=20261102" defer></script>
