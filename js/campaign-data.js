@@ -64,15 +64,15 @@ var campaignData = {
         '・日曜日は定休日です（期間中は12月13日・20日がお休みです）。\n' +
         '・お支払いは現金のみです。\n' +
         '・アレルギーについては、お店にお尋ねください。',
-      titleEn: 'Tebichi Soup Set Meal with Shima Ninjin (Island Carrots)',
+      titleEn: 'Tebichi (Pig\'s Feet) Soup Set Meal with Shima Ninjin (Island Carrots)',
       periodEn: 'Available: Friday, December 11 to Saturday, December 26',
-      bandLabelEn: 'Tebichi Soup Set Meal with Island Carrots (December 11 to 26)',
+      bandLabelEn: 'Tebichi (Pig\'s Feet) Soup Set Meal with Island Carrots (December 11 to 26)',
       imageAltEn: 'Flyer for Nakagusuku Village Shima Ninjin Week. Tebichi soup set meal with ' +
         'island carrots, 1,300 yen (tax included), available from Friday, December 11 to Saturday, December 26.',
       bodyEn:
         '<strong>Nakagusuku Village Shima Ninjin Week</strong> (limited time only)\n\n' +
-        'Seasonal shima ninjin (Okinawan island carrots) grown in Nakagusuku Village, ' +
-        'with slowly simmered tebichi (pig\'s feet). A local taste for a limited time only.\n\n' +
+        'Seasonal shima ninjin (Okinawan island carrots) from Nakagusuku Village, ' +
+        'paired with slowly simmered tebichi (pig\'s feet). Enjoy this local flavor while it lasts.\n\n' +
         '<strong>1,300 yen</strong> (tax included)\n\n' +
         'The set includes:\n' +
         '• Tebichi soup with island carrots\n' +

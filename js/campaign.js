@@ -5,7 +5,9 @@
      普段は触りません。
    ・載せる期間の判定は、お知らせの窓と同じ NoticePeriod（js/notice-modal.js）を
      そのまま使います。日本時間で判定し、閲覧者の端末の時計の地域には左右されません。
-   ・読み込み順： campaign-data.js（同期） → notice-modal.js（defer） → campaign.js（defer）
+   ・読み込み順： campaign-data.js → notice-modal.js → campaign.js の順に書く。
+     期間限定のページは campaign-data.js を defer なし、トップ（日英）は 3つとも defer で読む。
+     defer のものは書いた順に動くので、どちらでも campaign.js より先に中身が読み込まれる
    ・HTML の目印（どれも無ければ何もしません）
        data-campaign-link       … ヘッダーの「期間限定」。載せる品があるときだけ出す
        data-campaign-band       … トップの写真の下の帯。載せる品があるときだけ出す
@@ -106,7 +108,12 @@
     // アドレスの # が品の目印を指しているとき（例: /campaign/#shimaninjin-2026）は、そこへ移る。
     // 中身を後から足すので、ブラウザの自動の移動が効かないため
     if (location.hash) {
-      var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      var target = null;
+      try {
+        target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      } catch (e) {
+        // # の後ろが壊れた文字（例: #%E0%A4）のときは移らない
+      }
       if (target && listEl.contains(target)) target.scrollIntoView();
     }
   }
