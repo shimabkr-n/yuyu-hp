@@ -179,16 +179,16 @@ var campaignData = {
       titleEn: 'New Year\'s Eve and New Year Party Platter',
       periodEn: 'Order by Saturday, December 26',
       bandLabelEn: 'New Year party platter (order by December 26)',
-      imageAltEn: 'Notice for our New Year\'s Eve and New Year party platter. Serves 6 to 8, 14 items, ' +
+      imageAltEn: 'Notice for our New Year\'s Eve and New Year party platter. Serves 6 to 8, 14 dishes, ' +
         '7,407 yen excluding tax (8,000 yen including tax). Order by Saturday, December 26. ' +
         'Pick-up at the restaurant from Monday, December 28 to Friday, January 1.',
       bodyEn:
         'How about our party platter for your family gatherings over New Year\'s Eve and the New Year holidays?\n\n' +
-        '<strong>Serves 6 to 8, 14 items: 7,407 yen excluding tax (8,000 yen including tax)</strong>\n\n' +
+        '<strong>Serves 6 to 8, 14 dishes: 7,407 yen excluding tax (8,000 yen including tax)</strong>\n\n' +
         'The platter includes:\n' +
         'Inari sushi, fried chicken (karaage), fried shrimp, fried white fish, ham and cheese, ' +
         'meatballs and quail-egg Scotch eggs, teriyaki chicken rolled with vegetables, ' +
-        'chikuwa (fish cake) rolls with imitation crab, cheese, shiso leaf and pickled plum, ' +
+        'chikuwa (fish cake) rolls (imitation crab, cheese, shiso leaf and pickled plum), ' +
         'kombu-maki (kelp rolls), chikuzen-ni (simmered chicken and vegetables), ' +
         'burdock root rolled in meat, ta-imo (Okinawan taro), kuzu mochi (a Japanese sweet) ' +
         'and macaroni salad\n\n' +
