@@ -207,7 +207,7 @@ function renderPage(key, t, menu, labels) {
   </div>
 </section>
 ` : '';
-  const campaignScripts = t.campaign ? '\n<script src="/js/campaign-data.js?v=20261210" defer></script>\n<script src="/js/campaign.js?v=20261210" defer></script>' : '';
+  const campaignScripts = t.campaign ? '\n<script src="/js/campaign-data.js?v=20261218" defer></script>\n<script src="/js/campaign.js?v=20261210" defer></script>' : '';
 
   const faqItems = t.faq.items
     .map(([q, a]) => `      <div>\n        <h3 class="font-bold text-lg mb-1">${esc(q)}</h3>\n        <p class="leading-relaxed">${esc(a)}</p>\n      </div>`)

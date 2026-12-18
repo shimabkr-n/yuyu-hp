@@ -142,6 +142,70 @@ var campaignData = {
         'class="underline">@yuyu_jyuan</a>).\n\n' +
         '* Photos are for illustration only.\n' +
         '* Quantities are limited, so items may sell out.'
+    },
+    {
+      // ご予約受付の締切（12月26日）いっぱいで消す。中身は店の POP と投稿の文（2026-12-18 の版）にそろえる。
+      // 金額は「税別」が先・「税込」を括弧で並べる（12/18 本人決定）。税別だけを太字にしない（総額表示のため）
+      id: 'ordoburu-2026',
+      endAt: '2026-12-27 00:00',
+      title: '大晦日／お正月オードブル',
+      period: 'ご予約受付：12月26日（土）まで',
+      bandLabel: '大晦日／お正月オードブル（ご予約は12月26日まで）',
+      image: '/images/ordoburu-2026.webp',
+      imageWidth: 1080,
+      imageHeight: 1350,
+      imageAlt: '大晦日／お正月オードブルのお知らせ。6〜8人前・全14品、税別7,407円（税込8,000円）、' +
+        'ご予約受付は12月26日（土）まで、お受け取りは12月28日（月）から1月1日（金）まで、店舗にて',
+      body:
+        'ご家族やご親戚の集まりに、悠愉樹庵のオードブルはいかがですか。\n\n' +
+        '【6〜8人前・全14品】<strong>税別7,407円（税込8,000円）</strong>\n\n' +
+        '【お品書き】\n' +
+        'いなりずし、鶏のから揚げ、えびフライ、白身フライ、ハムチーズ、ミートボール＆うずらスコッチエッグ、' +
+        '鶏の野菜巻き（照り焼き）、ちくわ巻き（カニカマ・チーズ・大葉・梅肉）、昆布巻き、筑前煮、' +
+        'ごぼう肉巻き、田芋、くず餅、マカロニサラダ\n\n' +
+        '・ご予約受付：<strong>12月26日（土）まで</strong>\n' +
+        '・お受け取り：<strong>12月28日（月）〜1月1日（金）</strong>\n' +
+        '・お受け取りは店舗のみ、時間はご予約のときに承ります。\n' +
+        '・お支払いは現金のみです。\n\n' +
+        'ご予約は、店頭、お電話（<a href="tel:098-895-2280" class="underline" data-track="tel">098-895-2280</a>' +
+        '／11:00〜15:00・日曜休み）、InstagramのDM（<a href="https://www.instagram.com/yuyu_jyuan/" ' +
+        'target="_blank" rel="noopener" class="underline">@yuyu_jyuan</a>）で承ります。' +
+        'DMは、お店からの返信をもって、ご予約の確定となります。\n\n' +
+        '※数量限定のため、なくなり次第終了します。\n' +
+        '※写真は盛り付けの一例です。\n' +
+        '※内容は仕入れにより一部変わることがあります。\n' +
+        '※アレルギーのある方は、ご予約の前にお尋ねください。\n' +
+        '※12月27日（日）〜1月5日（火）は、店内でのお食事はお休みです。',
+      titleEn: 'New Year\'s Eve and New Year Party Platter',
+      periodEn: 'Order by Saturday, December 26',
+      bandLabelEn: 'New Year party platter (order by December 26)',
+      imageAltEn: 'Notice for our New Year\'s Eve and New Year party platter. Serves 6 to 8, 14 dishes, ' +
+        '7,407 yen excluding tax (8,000 yen including tax). Order by Saturday, December 26. ' +
+        'Pick-up at the restaurant from Monday, December 28 to Friday, January 1.',
+      bodyEn:
+        'How about our party platter for your family gatherings over New Year\'s Eve and the New Year holidays?\n\n' +
+        '<strong>Serves 6 to 8, 14 dishes: 7,407 yen excluding tax (8,000 yen including tax)</strong>\n\n' +
+        'The platter includes:\n' +
+        'Inari sushi, fried chicken (karaage), fried shrimp, fried white fish, ham and cheese, ' +
+        'meatballs and quail-egg Scotch eggs, teriyaki chicken rolled with vegetables, ' +
+        'chikuwa (fish cake) rolls (imitation crab, cheese, shiso leaf and pickled plum), ' +
+        'kombu-maki (kelp rolls), chikuzen-ni (simmered chicken and vegetables), ' +
+        'burdock root rolled in meat, ta-imo (Okinawan taro), kuzu mochi (a Japanese sweet) ' +
+        'and macaroni salad\n\n' +
+        '• Order by: <strong>Saturday, December 26</strong>\n' +
+        '• Pick-up: <strong>Monday, December 28 to Friday, January 1</strong>\n' +
+        '• Pick-up at the restaurant only. We will arrange the pick-up time when you order.\n' +
+        '• Cash only.\n\n' +
+        'To order, please visit the restaurant, call us ' +
+        '(<a href="tel:+81988952280" class="underline" data-track="tel">+81-98-895-2280</a>, ' +
+        '11:00 to 15:00, closed on Sundays), or send us a direct message on Instagram ' +
+        '(<a href="https://www.instagram.com/yuyu_jyuan/" target="_blank" rel="noopener" ' +
+        'class="underline">@yuyu_jyuan</a>). Orders by direct message are confirmed once we reply.\n\n' +
+        '* Quantities are limited, so orders will close once we sell out.\n' +
+        '* The photo shows one example of the arrangement.\n' +
+        '* Contents may change slightly depending on available ingredients.\n' +
+        '* If you have any allergies, please ask us before ordering.\n' +
+        '* We will be closed for dining in from Sunday, December 27 to Tuesday, January 5.'
     }
   ]
 
