@@ -44,59 +44,37 @@ var noticeData = {
   // 空配列 [] にするとモーダルは表示されません
   notices: [
     {
-      // ご予約受付の締切（12月26日）いっぱいで消す
-      endAt: '2026-12-27 00:00',
-      title: '12月26日（土）まで、年越しそばのお持ち帰りのご予約受付中です。',
+      // 営業開始の日（1月7日）になった時点で消す
+      endAt: '2027-01-07 00:00',
+      title: '謹賀新年　新年は1月7日（木）より営業いたします',
       body:
-        // チラシの画像は題のすぐ下に出す（12/5 本人の指示）
-        '<img src="/images/toshikoshi-soba-2026.webp" width="1055" height="1491" ' +
-        'alt="年越しそばのチラシ。3食セット3,500円（税込）、ご予約受付は12月26日（土）まで、' +
-        'お受け渡しは12月28日（月）から31日（木）まで、店舗のみ" class="block w-full h-auto mb-4 rounded">' +
-        'いつも悠愉樹庵をご利用いただき、誠にありがとうございます。\n\n' +
-        'お店の味をご自宅で。人気のそば3種を、年越しそば用にご用意しました' +
-        '（<strong>限定300食</strong>）。\n\n' +
-        '【3食セット】<strong>3,500円</strong>（税込）\n' +
-        '悠愉そば・三枚肉そば・テビチそば（各1食）\n\n' +
-        '【単品（1食ずつのご注文）】\n' +
-        '・悠愉そば　1,300円（税込）\n' +
-        '・三枚肉そば　1,000円（税込）\n' +
-        '・テビチそば　1,300円（税込）\n\n' +
-        '・ご予約受付：<strong>12月26日（土）まで</strong>\n' +
-        '・お受け渡し：<strong>12月28日（月）〜31日（木）</strong>\n' +
-        '・お受け渡しは店舗のみとなります。\n' +
-        '・お支払いは現金のみです。\n\n' +
-        'ご注文は、店頭、お電話（<a href="tel:098-895-2280" class="underline">098-895-2280</a>）、' +
-        'InstagramのDM（<a href="https://www.instagram.com/yuyu_jyuan/" target="_blank" rel="noopener" ' +
-        'class="underline">@yuyu_jyuan</a>）にてお待ちしております。\n\n' +
-        '※写真はイメージです。\n' +
-        '※数量限定のため、売り切れの際はご了承ください。',
-      titleEn: 'Toshikoshi Soba (New Year\'s Eve Noodles) to Take Home: Order by Saturday, December 26',
+        // 年賀の画像は題のすぐ下に出す
+        '<img src="/images/nenga-2027.webp" width="793" height="1121" ' +
+        'alt="謹賀新年。旧年中は格別のご厚情を賜り誠にありがとうございました。' +
+        '本年も初心を忘れず、皆様とのご縁を大切に、より一層精進してまいります。' +
+        '本年も変わらぬお付き合いのほどよろしくお願いいたします。令和九年 元旦 悠愉樹庵" ' +
+        'class="block w-full h-auto mb-4 rounded">' +
+        '【年末年始の休業のお知らせ】\n' +
+        '・休業期間：<strong>12月28日（月）〜1月6日（水）</strong>\n' +
+        '・営業開始：<strong>1月7日（木）11:00</strong>より\n\n' +
+        '※1月6日（水）もお休みです。お間違えのないようお願いいたします。\n' +
+        '※1月7日（木）からは通常どおり営業いたします（11:00〜15:00／日曜定休）。\n\n' +
+        'ご不便をおかけいたしますが、何卒よろしくお願い申し上げます。\n' +
+        '皆さまのご来店を、スタッフ一同心よりお待ちしております。',
+      titleEn: 'Happy New Year! We Reopen on Thursday, January 7',
       bodyEn:
-        // 日本語と同じく、チラシの画像は題のすぐ下に出す
-        '<img src="/images/toshikoshi-soba-2026.webp" width="1055" height="1491" ' +
-        'alt="Flyer for New Year\'s Eve soba to take home. Set of three: 3,500 yen (tax included). ' +
-        'Order by Saturday, December 26. Pick-up at the restaurant from Monday, December 28 ' +
-        'to Thursday, December 31." class="block w-full h-auto mb-4 rounded">' +
-        'Thank you very much for your continued patronage of Yuyu-Juan.\n\n' +
-        'Enjoy the taste of our restaurant at home. We have prepared three of our popular soba ' +
-        'for New Year\'s Eve (<strong>limited to 300 servings</strong>).\n\n' +
-        '<strong>Set of three: 3,500 yen</strong> (tax included)\n' +
-        'One each of Yuyu Soba, Pork Belly Soba and Tebichi Soba (Pig\'s Feet)\n\n' +
-        'Single servings (tax included):\n' +
-        '• Yuyu Soba: 1,300 yen\n' +
-        '• Pork Belly Soba: 1,000 yen\n' +
-        '• Tebichi Soba (Pig\'s Feet): 1,300 yen\n\n' +
-        '• Order by: <strong>Saturday, December 26</strong>\n' +
-        '• Pick-up: <strong>Monday, December 28 to Thursday, December 31</strong>\n' +
-        '• Pick-up at the restaurant only.\n' +
-        '• Cash only.\n\n' +
-        'To order, please visit the restaurant, call us ' +
-        '(<a href="tel:+81988952280" class="underline">+81-98-895-2280</a>), ' +
-        'or send us a direct message on Instagram ' +
-        '(<a href="https://www.instagram.com/yuyu_jyuan/" target="_blank" rel="noopener" ' +
-        'class="underline">@yuyu_jyuan</a>).\n\n' +
-        '* Photos are for illustration only.\n' +
-        '* Quantities are limited, so items may sell out.'
+        // 日本語と同じく、年賀の画像は題のすぐ下に出す
+        '<img src="/images/nenga-2027.webp" width="793" height="1121" ' +
+        'alt="New Year\'s greeting card from Yuyu-Juan (in Japanese), with two shisa ' +
+        'lion-dogs dressed as sheep" class="block w-full h-auto mb-4 rounded">' +
+        'Thank you very much for your support over the past year. ' +
+        'We look forward to welcoming you again in 2027.\n\n' +
+        '<strong>New Year holiday closure</strong>\n' +
+        '• Closed: <strong>Monday, December 28 to Wednesday, January 6</strong>\n' +
+        '• Reopening: <strong>Thursday, January 7 at 11:00</strong>\n\n' +
+        '* Please note that we are also closed on Wednesday, January 6.\n' +
+        '* From January 7, we will be open as usual (11:00 - 15:00, closed on Sundays).\n\n' +
+        'We apologize for any inconvenience, and thank you for your understanding.'
     }
   ]
 
