@@ -58,8 +58,7 @@ var noticeData = {
         '・休業期間：<strong>12月28日（月）〜1月6日（水）</strong>\n' +
         '・営業開始：<strong>1月7日（木）11:00</strong>より\n\n' +
         '※1月6日（水）もお休みです。お間違えのないようお願いいたします。\n' +
-        '※1月7日（木）からは通常どおり営業いたします（11:00〜15:00／日曜定休）。\n' +
-        '※ご予約いただいたオードブルは、お約束の時間にお渡しいたします。\n\n' +
+        '※1月7日（木）からは通常どおり営業いたします（11:00〜15:00／日曜定休）。\n\n' +
         'ご不便をおかけいたしますが、何卒よろしくお願い申し上げます。\n' +
         '皆さまのご来店を、スタッフ一同心よりお待ちしております。',
       titleEn: 'Happy New Year! We Reopen on Thursday, January 7',
@@ -74,8 +73,7 @@ var noticeData = {
         '• Closed: <strong>Monday, December 28 to Wednesday, January 6</strong>\n' +
         '• Reopening: <strong>Thursday, January 7 at 11:00</strong>\n\n' +
         '* Please note that we are also closed on Wednesday, January 6.\n' +
-        '* From January 7, we will be open as usual (11:00 - 15:00, closed on Sundays).\n' +
-        '* Pre-ordered party platters can still be picked up at the agreed time.\n\n' +
+        '* From January 7, we will be open as usual (11:00 - 15:00, closed on Sundays).\n\n' +
         'We apologize for any inconvenience, and thank you for your understanding.'
     }
   ]
